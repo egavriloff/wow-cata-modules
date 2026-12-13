@@ -61,6 +61,3 @@ cataforge/packages/native-api-diagnostics/*.toc text eol=lf
 
 cataforge/packages/native-graphics-diagnostics/*.toc text eol=lf
 
-# Preserve original donor bytes and their recorded SHA-256 across checkouts.
-Assets/Donors/** -text
-Assets/Donors/README.md text eol=lf
