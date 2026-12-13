@@ -8,6 +8,7 @@
 *.h       text eol=lf
 *.hpp     text eol=lf
 *.cmake   text eol=lf
+*.patch   text eol=lf
 
 # Configuration and documentation
 *.md      text eol=lf
@@ -20,6 +21,8 @@
 *.sql     text eol=lf
 *.sh      text eol=lf
 *.xml     text eol=lf
+*.lua     text eol=lf
+cataforge/packages/native-api-diagnostics/*.toc text eol=lf
 
 # Python
 *.py       text eol=lf
@@ -55,3 +58,9 @@
 *.pdb     binary
 *.lib     binary
 *.mpq     binary
+
+cataforge/packages/native-graphics-diagnostics/*.toc text eol=lf
+
+# Preserve original donor bytes and their recorded SHA-256 across checkouts.
+Assets/Donors/** -text
+Assets/Donors/README.md text eol=lf

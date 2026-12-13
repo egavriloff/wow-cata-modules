@@ -26,6 +26,20 @@ indent_size = 4
 indent_style = space
 indent_size = 2
 
+[*.lua]
+max_line_length = 120
+quote_style = double
+auto_collapse_lines = false
+line_space_after_if_statement = min(2)
+line_space_after_function_statement = min(2)
+line_space_after_for_statement = min(2)
+line_space_after_while_statement = min(2)
+line_space_after_repeat_statement = min(2)
+line_space_after_do_statement = min(2)
+line_space_after_local_or_assign_statement = keep
+line_space_after_expression_statement = keep
+line_space_around_block = fixed(1)
+
 [Makefile]
 indent_style = tab
 
